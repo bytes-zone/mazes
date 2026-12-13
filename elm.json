@@ -14,7 +14,7 @@
             "elm/time": "1.0.0",
             "elm/url": "1.0.0",
             "mpizenberg/elm-pointer-events": "4.0.2",
-            "rtfeldman/elm-css": "17.0.5"
+            "rtfeldman/elm-css": "18.0.0"
         },
         "indirect": {
             "elm/bytes": "1.0.8",
